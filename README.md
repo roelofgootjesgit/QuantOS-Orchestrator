@@ -135,8 +135,9 @@ Use `python quantmetrics.py --help` and per-subcommand `--help` for full options
 
 ## Documentation
 
+- [Project operating model](docs/QUANTMETRICS_PROJECT_OPERATING_MODEL.md) — canonical roadmap phases, sprint process, gates and agent responsibilities.
 - [GitHub profile README (template to paste)](docs/GITHUB_PROFILE_README.md) — landing page for `github.com/<you>/<you>`.
 - [Suite showcase (technical CV)](docs/SHOWCASE.md) — problem, architecture rationale, validation, deployment roadmap.
 - [Suite start (handout)](docs/SUITE_START_HANDOUT.md) — `.env`, common commands, workspace, `QUANTBRIDGE_SRC_PATH`.
-- [Roadmap](docs/Roadmap_os.md)
-- [Sprint plan](docs/QUANTMETRICS_SPRINT_PLAN.md)
+- [Earlier platform roadmap](docs/Roadmap_os.md) — background/reference; use the project operating model for current phases and status.
+- [Initial sprint plan](docs/QUANTMETRICS_SPRINT_PLAN.md) — historical planning draft; use the project operating model for active sprint planning.
